@@ -10,6 +10,30 @@ public class StackEjemplos {
         runEjemplo1();
         runEjemplo2();
         runEjemplo3();
+        runEjemplo4();
+    }
+
+    private void runEjemplo4() {
+        System.out.println("--- E4 -> VALIDADOR ---");
+            
+        String c = " (()[] ";
+        Stack<Character> s = new Stack<>();
+
+        for(char | : c; ) {
+            if(c == "(" || c == "[" or c ==   ) {
+                s.push(c);
+            }
+            if(c == "(" || c == "]" ) {
+                u = s.pop();
+
+            }
+            if(u == c) {
+
+            }
+
+        }
+        
+
     }
 
     private void runEjemplo3() {
@@ -22,6 +46,14 @@ public class StackEjemplos {
         stack.push(new Persona(3, "Ana", 24));
         stack.push(new Persona(4, "Pedro", 25));
         stack.push(new Persona(5, "Juan", 30));
+
+        System.out.println("pilas/t" + stack);
+        Persona p = stack.pop();
+        stack.pop();
+        System.out.println(stack.pop());
+        Persona p2 = stack.peek();
+        stack.push(p);
+        System.out.println("Tamanio/t " + stack.size());
     }
 
     private void runEjemplo2() {

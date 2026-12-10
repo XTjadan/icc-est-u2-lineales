@@ -22,7 +22,7 @@ public record Persona(
     }
     @Override
     public String toString() {
-        return "Persona [id=" + id + ", nombre=" + nombre + ", edad=" + edad + "]";
+        return "Persona | id: " + id + " |  nombre: " + nombre + " | edad: " + edad + " | ";
     }
 
     
