@@ -2,17 +2,44 @@ package lineales;
 
 import java.util.Stack;
 
+import models.Persona;
+
 public class StackEjemplos {
     
     public StackEjemplos() {
         runEjemplo1();
         runEjemplo2();
+        runEjemplo3();
+    }
+
+    private void runEjemplo3() {
+        System.out.println("E3 -> STACK DE OBJETOS");
+
+        Stack<Persona> stack = new Stack<>();
+
+        stack.push(new Persona(1, "Juan", 20));
+        stack.push(new Persona(2, "Maria", 22));
+        stack.push(new Persona(3, "Ana", 24));
+        stack.push(new Persona(4, "Pedro", 25));
+        stack.push(new Persona(5, "Juan", 30));
     }
 
     private void runEjemplo2() {
         System.out.println("E2 -> STACK");
         Stack<Integer> stack = new Stack<>();
 
+        stack.push(10);
+        stack.push(20);
+        stack.push(30);
+        stack.push(40);
+        stack.push(50);
+
+        System.out.println("Tamano/t " + stack.size());
+        System.out.println("TOPE/t " + stack.peek());
+        System.out.println("Tamano/t " + stack.size());
+        System.out.println("TOPE/t "  + stack.pop());
+        System.out.println("Tamano/t " + stack.size());
+        System.out.println("Pilas/t " + stack);
     }
 
     private void runEjemplo1() {
