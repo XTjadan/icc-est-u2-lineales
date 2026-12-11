@@ -7,9 +7,9 @@ import models.Persona;
 public class StackEjemplos {
     
     public StackEjemplos() {
-        runEjemplo1();
-        runEjemplo2();
-        runEjemplo3();
+       // runEjemplo1();
+        //runEjemplo2();
+        //runEjemplo3();
         runEjemplo4();
     }
 
@@ -19,21 +19,34 @@ public class StackEjemplos {
         String c = " (()[] ";
         Stack<Character> s = new Stack<>();
 
-        for(char | : c; ) {
-            if(c == "(" || c == "[" or c ==   ) {
-                s.push(c);
+        for(char l : c.toCharArray() ) {
+            if(l == '(' || l == '[' || l == '{') {
+                s.push(l);
             }
-            if(c == "(" || c == "]" ) {
-                u = s.pop();
-
+            if(l == ')' || l == ']' || l == '}') {
+                if(s.empty()) {
+                    System.out.println("False");
+                    return ;
+                }
+                char u = s.pop();
+                if(u == '(' && l == ')' || u == '[' && l == ']' || u == '{' && l == '}') {
+                    continue;
+                }else {
+                    System.out.println("False");
+                    return ;
+                }
             }
-            if(u == c) {
-
+    
             }
-
+            if(s.empty()) {
+                System.out.println("True");
+            }else {
+                System.out.println("False");
         }
-        
+            
 
+            
+            
     }
 
     private void runEjemplo3() {
