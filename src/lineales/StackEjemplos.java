@@ -7,9 +7,9 @@ import models.Persona;
 public class StackEjemplos {
     
     public StackEjemplos() {
-       // runEjemplo1();
-        //runEjemplo2();
-        //runEjemplo3();
+        runEjemplo1();
+        runEjemplo2();
+        runEjemplo3();
         runEjemplo4();
     }
 
