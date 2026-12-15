@@ -1,4 +1,4 @@
-package lineales;
+package stacks;
 
 import java.util.Stack;
 
@@ -97,6 +97,7 @@ public class StackEjemplos {
             stack[size++] = 20;
             stack[size++] = 30;
 
+            
             // PEEK
 
             System.out.println("TOP: " + stack[size - 1]);
@@ -112,3 +113,5 @@ public class StackEjemplos {
         
     }
 }
+
+

@@ -1,6 +1,6 @@
 import java.util.Stack;
 
-import lineales.StackEjemplos;
+import stacks.StackEjemplos;
 
 public class App {
     public static void main(String[] args) throws Exception {

@@ -1,18 +1,48 @@
-## Getting Started
+Estructuras de datos lineales
+Proyecto: icc-est-u2-lineales
+Integrante: Xavier Tiñigañay 
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Descripción
+Proyecto de implementación de estructuras de datos lineales en Java. Organiza ejemplos, demostraciones guiadas y ejercicios prácticos de pilas (stacks).
 
-## Folder Structure
+Organización del proyecto
 
-The workspace contains two folders by default, where:
+src/
+├── App.java
+├── models/
+│   └── Person.java
+├── stacks/
+   ├── StacksEjemplos.java
+   ├── demos/
+   │   ├── StacksDemos.java
+   │   ├── StackDemo1.java
+   │   └── ...
+   └── exercises/
+       ├── StacksEjercicios.java
+       ├── StackEjercicio1.java
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Componentes
+Componente	Responsabilidad
+App.java	Punto de entrada del proyecto.
+models/	Modelos de datos compartidos.
+stacks/	Implementaciones y aplicaciones de pilas.
+demos/	Demostraciones guiadas del material teórico.
+exercises/	Soluciones de ejercicios prácticos.
+*Ejemplos.java	Ejemplos desarrollados en clase.
+*Demos.java	Coordinación de las demostraciones.
+*Ejercicios.java	Coordinación de los ejercicios.
+Ejecución
+App.java constituye el único punto de entrada del proyecto.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+Las clases coordinadoras ejecutan los ejemplos, demostraciones y ejercicios correspondientes a cada estructura de datos.
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+Cada demostración y ejercicio se implementa en un archivo independiente, sin definir métodos main adicionales.
 
-## Dependency Management
+Modelos compartidos
+El paquete models contiene las clases reutilizables por las diferentes estructuras de datos.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+public record Person(int id, String name, int age) {}
+Diagrama UML de Person
+
+Material de referencia
+Pilas en Java   
