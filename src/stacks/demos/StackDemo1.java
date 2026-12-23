@@ -33,6 +33,7 @@ public class StackDemo1 {
             }
         } catch (Throwable e) {
             System.out.println("Error en Demo 1: " + e.getMessage());
+            
         }
     }
 }
